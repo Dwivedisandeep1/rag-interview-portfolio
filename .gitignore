@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Private local scheduling/posting state
+linkedin_queue.json

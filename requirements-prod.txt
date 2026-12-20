@@ -1,0 +1,15 @@
+# Optional production dependencies.
+# All 6 projects run out-of-the-box with zero external dependencies using the
+# deterministic offline providers in shared/providers.py.
+# Install these to swap in real embeddings, FAISS, Cross-Encoders, LLMs, or LangGraph.
+
+numpy>=1.26
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+sentence-transformers>=3.0
+openai>=1.40
+langgraph>=0.2
+networkx>=3.2
+fastapi>=0.115
+uvicorn>=0.30
+pytest>=8.0
